@@ -1,3 +1,5 @@
+At first, download [this compose file](https://raw.githubusercontent.com/Ques-Study/WeatherCalendarServer/develop/docker/wcprj)
+
 1. Run services
 $ docker-compose -f wcprj up -d
 
