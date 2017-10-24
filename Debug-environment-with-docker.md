@@ -7,6 +7,7 @@ $ docker-compose -f wcprj up -d
 $ docker attach wc
 
 * Change host of mongodb into "wc_mongo" in file "/models/mongoose-utils.js"
+* Host URL: "127.0.0.1:3000"
 
 3. Stop services
 $ docker-compose -f wcprj down
