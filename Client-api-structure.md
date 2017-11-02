@@ -1,9 +1,9 @@
 GET
 
 
-Request: https://HOST/path/to/api/ZONE_CODE?days=DAYS_IN_INT
+Request: https://HOST/path/to/api/:ZONE_CODE/:DATE
 - ZONE_CODE: aabbbccccc
-- DAYS_IN_INT
+- DATE: yyyymmdd
 
 
 Result:
@@ -26,7 +26,7 @@ status code: STATUS_CODE
 }
 
 - RESPONSE_CODE: 404
-- ERROR_MESSAGE: "No matching ZONE_CODE: \(ZONE_CODE)"
+- ERROR_MESSAGE: "No matching weather for ZONE_CODE: " + ZONE_CODE + " and DATE: " + DATE
 
 - STATUS_CODE: 503
 - ERROR_MESSAGE: "No available weather information for now"
